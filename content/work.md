@@ -17,6 +17,12 @@ I approach Notion as shared knowledge infrastructure: workflows, ownership, gove
 
 [Read about my Notion work](/notion-work/).
 
+## Miro visual collaboration
+
+I use Miro to make ambiguous work visible: map processes and dependencies, connect stakeholder perspectives, and turn working sessions into decisions, ownership, and durable knowledge.
+
+[Read about my Miro work](/miro-work/).
+
 ## Pipeline Lab
 
 An evolving demonstration of a testable, AI-assisted content pipeline. The goal is to connect intake, drafting, review, human approval, and measurable quality controls in one workflow.
