@@ -9,6 +9,7 @@ They are **methods and operating models**, not claims that every component is de
 
 ## Explore the frameworks
 
+- [CTRL+ALT+Confluence](ctrl-alt-confluence/): Reset a Confluence environment that's become a liability — governance model, ownership structure, and quarterly maintenance included.
 - [Thoughtful Velocity](thoughtful-velocity/): Accelerate content operations without losing judgment, evidence, quality, or learning.
 - [Build-First AI Enablement](build-first-ai-enablement/): Move from AI promises to a working, bounded use case and a repeatable capability.
 - [Retrieval-Ready Enterprise](retrieval-ready-enterprise/): Make knowledge trustworthy, findable, current, and usable by people and AI.
