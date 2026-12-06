@@ -9,6 +9,8 @@ AI enablement is not a tool rollout, a prompt library, or a strategy deck that l
 
 I help content, marketing, knowledge, and technical teams put AI to work in the systems they already use. The aim is straightforward: identify the work worth changing, build practical workflows with the people who will own them, and establish the judgment, governance, and operating habits that keep the work useful after the pilot ends.
 
+[Read how I work with ChatGPT](/ai-enablement/chatgpt-experience/), including my approach to custom agents, workflow experimentation, and human review.
+
 ## Build first. Learn in the work.
 
 The quickest way to make AI feel abstract is to study it from a distance. I work embedded with the people closest to the work: writers, editors, subject-matter experts, product marketers, solution architects, sales teams, and the operators responsible for the knowledge behind the output.
