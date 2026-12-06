@@ -11,6 +11,12 @@ My content strategy work connects technical expertise, editorial decisions, oper
 
 [Explore the content strategy cluster](/content-strategy/).
 
+## Notion knowledge systems
+
+I approach Notion as shared knowledge infrastructure: workflows, ownership, governance, and reliable context for people and AI, rather than another collection of disconnected pages.
+
+[Read about my Notion work](/notion-work/).
+
 ## Pipeline Lab
 
 An evolving demonstration of a testable, AI-assisted content pipeline. The goal is to connect intake, drafting, review, human approval, and measurable quality controls in one workflow.
