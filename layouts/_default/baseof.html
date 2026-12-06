@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
 </head>
 <body>
+  {{ $currentPage := . }}
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
@@ -23,10 +24,21 @@
             <a href="{{ "how-i-work/" | relURL }}">How I work</a>
           </div>
         </details>
-        <details class="nav-dropdown">
+        <details class="nav-dropdown work-dropdown">
           <summary>Work <span class="caret" aria-hidden="true">▾</span></summary>
           <div class="dropdown-panel">
             <a href="{{ "work/" | relURL }}">Work overview</a>
+            {{ with .Site.GetPage "/content-strategy" }}
+            <details class="nav-submenu">
+              <summary>Content strategy <span class="caret" aria-hidden="true">▾</span></summary>
+              <div class="submenu-panel">
+                <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $currentPage.RelPermalink }} aria-current="page"{{ end }}>Content strategy overview</a>
+                {{ range .RegularPages.ByWeight }}
+                <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $currentPage.RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
+                {{ end }}
+              </div>
+            </details>
+            {{ end }}
             <a href="{{ "frameworks/" | relURL }}">Frameworks</a>
             <a href="{{ "frameworks/ctrl-alt-confluence/" | relURL }}">CTRL+ALT+Confluence</a>
             <a href="{{ "frameworks/ctrl-alt-sharepoint/" | relURL }}">CTRL+ALT+SharePoint</a>
@@ -114,6 +126,17 @@
         <a href="https://www.linkedin.com/in/willkelly/" target="_blank" rel="noopener noreferrer">Contact me on LinkedIn</a>
       </div>
     </div>
+    {{ with .Site.GetPage "/content-strategy" }}
+    <nav class="shell footer-cluster" aria-label="Content strategy navigation">
+      <h2>Content strategy</h2>
+      <div class="footer-cluster-links">
+        <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $currentPage.RelPermalink }} aria-current="page"{{ end }}>Content strategy overview</a>
+        {{ range .RegularPages.ByWeight }}
+        <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $currentPage.RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
+        {{ end }}
+      </div>
+    </nav>
+    {{ end }}
     <div class="shell footer-bottom"><span>© {{ now.Year }} Will Kelly. Built with Hugo and GitHub Pages.</span><a href="{{ "" | relURL }}">Back to home</a></div>
   </footer>
 </body>

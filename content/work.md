@@ -5,6 +5,12 @@ description: "Selected AI enablement, documentation, and content operations proj
 
 I build and document practical systems, not just slides about systems. The projects below include work in progress. A repository is evidence of code, not proof of production readiness.
 
+## Content strategy
+
+My content strategy work connects technical expertise, editorial decisions, operational workflows, AI, governance, and reusable knowledge.
+
+[Explore the content strategy cluster](/content-strategy/).
+
 ## Pipeline Lab
 
 An evolving demonstration of a testable, AI-assisted content pipeline. The goal is to connect intake, drafting, review, human approval, and measurable quality controls in one workflow.
