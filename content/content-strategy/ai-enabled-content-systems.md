@@ -26,7 +26,7 @@ A practical workflow might connect:
 
 **Intake → brief → trusted context → assisted drafting → claims verification → editorial review → answer readiness → publication → maintenance**
 
-The model is one component inside that chain. My [build-first AI enablement framework](/frameworks/build-first-ai-enablement/) explains the broader approach.
+The model is one component inside that chain. My [build-first AI enablement framework](/frameworks/build-first-ai-enablement/) explains the broader approach, and [how I think about AI content pipelines](/ai-enablement/pipeline-points-of-view/) states the positions and build rules behind it.
 
 ## Better context beats prompt gymnastics
 
