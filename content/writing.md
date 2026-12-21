@@ -13,3 +13,6 @@ The recurring themes are operationalizing AI, enterprise knowledge, technical co
 - [Substack](https://willkelly.substack.com/): essays and ongoing observations.
 - [GitHub](https://github.com/will-kelly): the technical work behind some of the arguments.
 
+## Quoted in CIO and CSO Online
+
+[Read my industry commentary](/industry-commentary/) on what a cloud bill can tell a security team, how to trace the data behind an AI result and why hybrid work challenges managers.
